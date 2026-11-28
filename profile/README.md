@@ -1,6 +1,6 @@
 # FE Nord AI-forum
 
-Her samler vi verktøy vi eksperimenterer med og utvikler med Claude og annen AI i hverdagen vår som rådgivere: MCP-servere, skills, plugins og skript for programmene vi jobber i (AutoCAD/Civil 3D, Revit, Excel m.fl.).
+Her samler vi verktøy vi eksperimenterer med og utvikler med Claude og annen AI i hverdagen vår som rådgivere: MCP-servere, skills, plugins, skript, programmer osv.
 
 Målet er å dele det som fungerer, lære av det som ikke gjør det, og unngå at alle bygger det samme hver for seg.
 
